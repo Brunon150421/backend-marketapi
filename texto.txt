@@ -1,0 +1,7 @@
+models: configura os tipos de dados e modela o banco de dados
+config: define a ativação do banco 
+middleware: medida de segurança de acesso 
+controllers: ações de controle de dados
+routes: rotas de chamado para o controle de dados
+senha: m2FApSvfAOuZmwhT
+
